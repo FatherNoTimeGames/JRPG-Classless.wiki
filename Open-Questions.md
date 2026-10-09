@@ -5,40 +5,15 @@ This page tracks unresolved design questions. Nothing on this page is final.
 ## Input Questions
 
 - Should Android back button act as `ui_cancel`?
-- Should touch use only direct taps, or also optional virtual buttons later?
+- Should touch use optional virtual buttons later?
 - Should desktop mouse be treated as touch during prototype?
 - What controller glyph style should be used?
 - Should camera preset toggle be bound to a shoulder button or stick click?
-- Should menu tabs use LB/RB, N/M, left/right navigation, or all of the above?
-
-## Next/Previous Page Behavior
-
-Current proposal:
-
-- `battle_next_page` and `battle_prev_page` are UI tab/page navigation actions.
-- In battle, they may switch command pages, target groups, or summary tabs.
-- In safe room/hub, they may switch major menu tabs.
-- In prototype, they may be reserved or used only for summary tabs.
-
-Open question:
-
-- Confirm this proposed behavior.
 
 ## Screen Orientation Questions
 
-- Should the prototype UI be designed portrait-first?
-- Should battle UI have separate portrait and landscape layouts?
+- How exactly should the battle UI reflow when rotating from landscape to portrait?
 - Should camera presets change based on orientation?
-- How should timeline, party status, command menu, and target selection be arranged in portrait?
-
-## Prototype Questions
-
-- Target selection will use UI buttons first, with clickable 3D models later.
-- Touch target flow is tap-to-select, then Confirm.
-- Prototype commands are Attack, Defend, and Wait.
-- What should Defend do in the prototype?
-- What should Wait do in the prototype?
-- Should battle log/message text be included in the prototype?
 
 ## Combat Questions
 
