@@ -51,18 +51,11 @@ Not included yet:
 
 ## Prototype Commands
 
-Confirmed prototype commands:
+Confirmed prototype commands and behaviors:
 
-- Attack.
-- Defend.
-- Wait.
-
-Open questions:
-
-- What exactly should Defend do in the prototype?
-- Should Defend reduce damage until the character’s next turn?
-- Should Wait simply pass the turn with no effect?
-- Should Wait have a small hidden benefit later?
+- **Attack:** Requires target selection. Deals damage based on placeholder stats.
+- **Defend:** Does not require target selection. Reduces damage taken until the character's next turn.
+- **Wait:** Does not require target selection. Passes the turn with no effect.
 
 ## Prototype Flow
 
@@ -71,7 +64,7 @@ Open questions:
 3. Timeline UI displays turn order.
 4. When a player combatant’s turn starts, command UI opens.
 5. Player chooses a command.
-6. If command requires target, target selection UI opens.
+6. If command requires target (Attack), target selection UI opens.
 7. Player navigates targets with controller/keyboard or taps with touch.
 8. Tap selects a target but does not immediately execute.
 9. Player confirms target.
@@ -89,19 +82,13 @@ Confirmed direction:
 - Clickable/tappable 3D enemy models may be added later.
 - Touch flow is tap-to-select, then Confirm.
 
-This keeps controller and keyboard navigation simple and avoids requiring precise 3D picking early.
-
 ## Screen Orientation Direction
 
 Confirmed direction:
 
-- Sensor-based rotation is allowed.
-- Prototype should function in portrait and landscape.
-- Portrait is an important use case.
-
-Open question:
-
-- Should the prototype UI be designed portrait-first, then adapted to landscape?
+- Sensor-based rotation is allowed for the final game.
+- The prototype will be designed **landscape-first**, as development and initial testing will happen in landscape.
+- Portrait adaptation will be handled later once the landscape baseline is proven.
 
 ## Prototype Input Requirements
 
@@ -122,9 +109,8 @@ Command menu must support:
 
 Next/previous page actions:
 
-- Reserved for UI tabs/pages.
-- May switch summary tabs, target groups, or command pages.
-- Not required for the simplest version of Attack target selection.
+- Confirmed as general UI tab/page navigation actions.
+- Reserved for UI tabs/pages (e.g., switching summary tabs).
 
 ## Proposed Prototype Scenes
 
